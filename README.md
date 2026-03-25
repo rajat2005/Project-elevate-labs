@@ -1,127 +1,196 @@
-# 📊 Customer Churn Analysis for Telecom Industry
+# 🚀 Startup Investment Analysis - Shark Tank India
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?logo=pandas)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange?logo=scikit-learn)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green.svg)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange.svg)](https://matplotlib.org/)
 
-## 📌 Project Overview
+## 📋 Project Overview
 
-Customer churn is one of the most critical challenges in the telecom industry. This project analyzes a telecom company's customer data (**7,043 records, 21 features**) to identify key factors driving customer attrition and build predictive models to forecast churn.
+This project analyzes investment trends, deal patterns, and investor behavior from **Shark Tank India Season 1**. Using Python-based data analysis and visualization techniques, we uncover insights about startup funding, industry preferences, and strategic investment patterns from India's premier startup reality show.
+
+**Project Type:** Data Analyst Internship Project  
+**Dataset:** Shark Tank India Season 1 (117 pitches)  
+**Status:** ✅ Completed
 
 ## 🎯 Objectives
 
-- Analyze customer demographics, services, and billing patterns affecting churn
-- Identify high-risk customer segments through Exploratory Data Analysis (EDA)
-- Build Machine Learning models (Logistic Regression & Random Forest) to predict churn
-- Provide actionable business recommendations to improve customer retention
-
-## 🗂️ Project Structure
-
-```
-telecom-churn-analysis/
-├── README.md                          # Project documentation
-├── telecom_customer_churn.csv         # Dataset (7,043 records)
-├── churn_analysis.py                  # Complete analysis script
-├── generate_dataset.py                # Dataset generation script
-├── Telecom_Churn_Analysis_Report.pdf  # Project report (1-2 pages)
-└── visualizations/                    # All generated charts
-    ├── 01_churn_distribution.png
-    ├── 02_demographics_churn.png
-    ├── 03_services_churn.png
-    ├── 04_tenure_analysis.png
-    ├── 05_monthly_charges.png
-    ├── 06_contract_churn.png
-    ├── 07_payment_method.png
-    ├── 08_correlation_heatmap.png
-    ├── 09_confusion_matrices.png
-    ├── 10_roc_curves.png
-    ├── 11_feature_importance.png
-    └── 12_executive_dashboard.png
-```
-
-## 🛠️ Tools & Technologies
-
-| Tool | Purpose |
-|------|---------|
-| **Python 3.x** | Primary programming language |
-| **Pandas & NumPy** | Data manipulation & computation |
-| **Matplotlib & Seaborn** | Data visualization |
-| **Scikit-learn** | Machine Learning models & evaluation |
+- Analyze deal success rates and investment patterns
+- Identify industry-wise funding trends
+- Understand shark investment behavior and preferences
+- Discover correlations between equity and investment amounts
+- Provide actionable insights for entrepreneurs and investors
 
 ## 📊 Key Findings
 
 | Metric | Value |
 |--------|-------|
-| Overall Churn Rate | ~40% |
-| Highest Churn Segment | Month-to-month contracts (~49.9%) |
-| Internet Service Impact | Fiber optic users churn at 50.6% |
-| Tenure Impact | Churned customers avg 25.2 months vs 30.7 months retained |
-| Monthly Charges | Churned: $71.70 avg vs Retained: $63.07 avg |
+| **Total Pitches Analyzed** | 117 |
+| **Successful Deals** | 65 (55.6% success rate) |
+| **Total Investment** | ₹2537 Lakhs INR |
+| **Average Investment** | ₹39 Lakhs per deal |
+| **Average Equity** | 16.4% |
+| **Most Active Shark** | Aman (28 deals) |
+| **Top Industry** | Others |
+
+### 💡 Major Insights
+
+1. **55.6% deal success rate** indicates selective investment criteria
+2. **Technology and F&B sectors** received highest attention
+3. **Average 2.2 sharks per deal** shows collaborative investment trend
+4. **Most investments** fell in ₹25-75 Lakhs range
+5. **Average equity of 16.4%** suggests balanced negotiations
+
+## 🗂️ Project Structure
+
+```
+Startup_Investment_Analysis_SharkTank/
+├── README.md                          # Project documentation
+├── requirements.txt                   # Python dependencies
+│
+├── data/                              # Dataset files
+│   ├── shark_tank_india.csv          # Original dataset
+│   ├── shark_tank_data.csv           # Cleaned dataset
+│   └── summary_statistics.json       # Key metrics
+│
+├── notebooks/                         # Analysis notebooks
+│   └── Shark_Tank_Analysis.ipynb     # Main analysis notebook
+│
+├── scripts/                           # Python scripts
+│   └── analysis.py                   # Reusable analysis functions
+│
+├── visualizations/                    # Generated charts (PNG)
+│   ├── industry_distribution.png     # Industry breakdown
+│   ├── investment_trends.png         # Investment patterns
+│   ├── shark_investment_patterns.png # Shark-wise analysis
+│   ├── deal_success_rate.png         # Success rate analysis
+│   ├── top_industries_funding.png    # Top funded industries
+│   ├── equity_vs_investment.png      # Correlation analysis
+│   ├── founder_success_summary.png   # Founder metrics
+│   └── dashboard.png                 # Comprehensive dashboard
+│
+├── report/                            # Project report
+│   └── Project_Report.pdf            # Detailed 2-page report
+│
+└── presentation/                      # Key findings
+    └── key_findings.md               # Summary insights
+```
+
+## 🛠️ Technologies Used
+
+- **Python 3.8+** - Core programming language
+- **Pandas** - Data manipulation and analysis
+- **NumPy** - Numerical computations
+- **Matplotlib** - Data visualization
+- **Seaborn** - Statistical visualizations
+- **ReportLab** - PDF report generation
+
+## 📦 Installation & Setup
+
+### Prerequisites
+- Python 3.8 or higher
+- pip package manager
+
+### Steps
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/yourusername/Startup_Investment_Analysis_SharkTank.git
+cd Startup_Investment_Analysis_SharkTank
+```
+
+2. **Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+3. **Run the analysis**
+```bash
+python scripts/analysis.py
+```
 
 ## 📈 Visualizations
 
-### Churn Distribution
-![Churn Distribution](visualizations/01_churn_distribution.png)
+The project includes 8 professional visualizations:
 
-### Demographics Analysis
-![Demographics](visualizations/02_demographics_churn.png)
+1. **Industry Distribution** - Breakdown of pitches by sector
+2. **Investment Trends** - Amount distribution and top industries
+3. **Shark Investment Patterns** - Individual shark performance
+4. **Deal Success Rate** - Overall and industry-wise success
+5. **Top Industries Funding** - Comparative analysis
+6. **Equity vs Investment** - Correlation study
+7. **Founder Success Summary** - Top funded startups
+8. **Comprehensive Dashboard** - All-in-one overview
 
-### Service Features Impact
-![Services](visualizations/03_services_churn.png)
+### Sample Visualization
+![Dashboard Preview](visualizations/dashboard.png)
 
-### Tenure Analysis
-![Tenure](visualizations/04_tenure_analysis.png)
+## 📄 Project Report
 
-### Monthly Charges
-![Charges](visualizations/05_monthly_charges.png)
+A comprehensive 2-page PDF report is available at `report/Project_Report.pdf` containing:
+- Introduction & Abstract
+- Methodology & Tools Used
+- Key Findings & Insights
+- Recommendations for Entrepreneurs
+- Conclusion
 
-### Contract Type Impact
-![Contract](visualizations/06_contract_churn.png)
+## 🔍 Methodology
 
-### Executive Dashboard
-![Dashboard](visualizations/12_executive_dashboard.png)
+1. **Data Collection** - Downloaded Shark Tank India Season 1 dataset
+2. **Data Cleaning** - Handled missing values, standardized formats
+3. **Feature Engineering** - Created industry categories, deal status
+4. **Exploratory Analysis** - Statistical analysis and pattern discovery
+5. **Visualization** - Created 8 professional charts and dashboard
+6. **Reporting** - Generated comprehensive PDF report
 
-## 🤖 Model Performance
+## 💼 Business Impact
 
-| Model | Accuracy | AUC-ROC |
-|-------|----------|---------|
-| Logistic Regression | 63.5% | 0.679 |
-| Random Forest | 63.9% | 0.677 |
+### For Entrepreneurs:
+- Understand typical equity expectations (10-20% for mid-range deals)
+- Identify high-potential industries (Tech, F&B)
+- Prepare for multi-shark negotiations
+- Align valuations with market benchmarks
 
-### ROC Curves
-![ROC](visualizations/10_roc_curves.png)
+### For Investors:
+- Benchmark investment amounts and equity percentages
+- Identify emerging industry trends
+- Understand collaborative investment patterns
+- Evaluate deal success metrics
 
-### Feature Importance
-![Features](visualizations/11_feature_importance.png)
+## 🎓 Skills Demonstrated
 
-## 💡 Business Recommendations
+- ✅ Data cleaning and preprocessing
+- ✅ Exploratory Data Analysis (EDA)
+- ✅ Statistical analysis and correlation studies
+- ✅ Data visualization and dashboard creation
+- ✅ Business insights generation
+- ✅ Technical report writing
+- ✅ Python programming best practices
 
-1. **Contract Migration** — Offer incentives for month-to-month customers to switch to annual/biennial contracts
-2. **Fiber Optic Improvement** — Improve service quality or offer competitive pricing for fiber optic plans
-3. **Early Engagement** — Implement onboarding programs for new customers (first 6 months)
-4. **Service Bundling** — Bundle security & tech support at discounted rates
-5. **Payment Optimization** — Encourage automatic payment methods with small discounts
-6. **Proactive Intervention** — Use the ML model to identify and engage at-risk customers
+## 📝 License
 
-## 🚀 How to Run
+This project is created for educational and portfolio purposes.
 
-```bash
-# Clone the repository
-git clone https://github.com/rajat2005/telecom-churn-analysis.git
-cd telecom-churn-analysis
+## 👤 Author
 
-# Install dependencies
-pip install pandas numpy matplotlib seaborn scikit-learn
+**Data Analyst Intern**  
+📧 Email: your.email@example.com  
+🔗 LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)  
+🐱 GitHub: [@yourusername](https://github.com/yourusername)
 
-# Run the analysis
-python churn_analysis.py
-```
+## 🙏 Acknowledgments
 
-## 📝 Report
+- Shark Tank India for the inspiring dataset
+- Data source: [GitHub - Shark Tank India Analysis](https://github.com/durveshshah/Shark-Tank-India-Analysis)
+- Internship program organizers
 
-The detailed project report (1-2 pages) is available as [Telecom_Churn_Analysis_Report.pdf](Telecom_Churn_Analysis_Report.pdf)
+## 📞 Contact
+
+For questions, suggestions, or collaboration opportunities:
+- Open an issue on GitHub
+- Email: your.email@example.com
 
 ---
 
-*Internship Project | Data Analyst Domain | 2026*
+⭐ **If you found this project helpful, please consider giving it a star!** ⭐
+
+*Last Updated: March 25, 2026*
